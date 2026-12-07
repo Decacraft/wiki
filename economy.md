@@ -13,6 +13,8 @@ Il existe plusieurs moyens de se faire de l'argent, à toi de les découvrir... 
 | `/sell hand` | Vendre ce que tu as dans la main |
 | `/sell inventory` | Vendre tout ce qui est vendable dans ton inventaire |
 | `/pay [joueur] [montant]` | Donner de l'argent à un autre joueur |
+| `/worth hand` | Permet de connaitre la valeur de vente des objets en main |
+| `/worth inventory` | Permet de connaitre la valeur de vente des objets de l'inventaire |
 
 ## Le codex
 

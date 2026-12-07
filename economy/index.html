@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848068124901">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849994494188">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../favicon.png" />
-    <link href="../resources/css/retype.css?v=4.6.0.848068124901" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849994494188" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.848068124901" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849994494188" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.848068124901" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849994494188" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -164,7 +164,9 @@
 | `/baltop` | Voir le classement des joueurs les plus riches |
 | `/sell hand` | Vendre ce que tu as dans la main |
 | `/sell inventory` | Vendre tout ce qui est vendable dans ton inventaire |
-| `/pay [joueur] [montant]` | Donner de l'argent à un autre joueur |">
+| `/pay [joueur] [montant]` | Donner de l'argent à un autre joueur |
+| `/worth hand` | Permet de connaitre la valeur de vente des objets en main |
+| `/worth inventory` | Permet de connaitre la valeur de vente des objets de l'inventaire |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -193,6 +195,14 @@
 <tr>
 <td><code translate="no" v-pre>/pay [joueur] [montant]</code></td>
 <td>Donner de l&#x27;argent à un autre joueur</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/worth hand</code></td>
+<td>Permet de connaitre la valeur de vente des objets en main</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/worth inventory</code></td>
+<td>Permet de connaitre la valeur de vente des objets de l&#x27;inventaire</td>
 </tr>
 </tbody>
 </table>
