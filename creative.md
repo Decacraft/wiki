@@ -27,7 +27,7 @@ Le plugin du monde créatif te donne une **parcelle personnelle** pour construir
 
 Les grades apportent plus de confort dans le monde créatif.
 
-| Avantage | Joueur | VIP | Master |
+| Avantage | Citoyen | VIP | Master |
 |---|:---:|:---:|:---:|
 | Nombre de parcelles | 1 | 2 | 3 |
 | Météo de la parcelle | ❌ | ✅ | ✅ |
