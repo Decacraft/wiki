@@ -9,7 +9,7 @@ order: 500
 
 En jouant sur DecaCraft, tu acceptes les règles ci-dessous. Elles sont là pour que tout le monde passe un bon moment.
 
-> **ℹ️ Dernière mise à jour :** `15/11/2026`. Le staff peut faire évoluer le règlement. En cas de doute, demande à un membre du staff.
+> **ℹ️ Dernière mise à jour :** `21/12/2026`. Le staff peut faire évoluer le règlement. En cas de doute, demande à un membre du staff.
 
 ## Article 1 : Le tchat
 
@@ -35,7 +35,7 @@ En jouant sur DecaCraft, tu acceptes les règles ci-dessous. Elles sont là pour
 
 ## Article 4 : La téléportation
 
-- À partir d'un certain grade, il est possible de se téléporter directement à un autre joueur (voir [Les Grades](/grades/)). N'abuse pas de ce pouvoir, sinon tu seras sanctionné.
+- À partir du grade VIP, il est possible de se téléporter directement à un autre joueur (voir [Les Grades](/grades/)). N'abuse pas de ce pouvoir et demande tout de même l'accord, sinon tu seras sanctionné.
 - Il est **strictement interdit** de se téléporter sur un membre du staff.
 
 ## Article 5 : Les ressources/maps
