@@ -14,4 +14,5 @@
 - [Boisson et Alcool](https://wiki.decacraft.net/alcool.md): Brasser des boissons et de l’alcool sur DecaCraft : cuisson, distillation, fermentation, scellage et vente. Guide complet de la mise à jour La Beuverie.
 - [Porte-armures personnalisés](https://wiki.decacraft.net/easyarmorstand.md): Personnalise tes porte-armures avec le plugin EasyArmorStand (EAS) : bâton éditeur, déplacement, options, couleurs de nom et copie des paramètres, sans commandes.
 - [Recettes personnalisées](https://wiki.decacraft.net/customrecipe.md): La liste des recettes de craft exclusives à DecaCraft : cadre invisible, ardoise des abîmes renforcée, grelampes, carte indestructible, coffre Alpha et éditeur de porte-armures.
+- [Les Grades](https://wiki.decacraft.net/grades.md): Tous les grades de DecaCraft : Citoyen, VIP et Master. Comparatif des avantages et liste complète des commandes disponibles pour chaque grade.
 - [Monde Créatif](https://wiki.decacraft.net/creative.md): Le monde créatif de DecaCraft : obtiens ta parcelle de 100x100 et construis en mode créatif. Commandes /plot, partage avec des amis et avantages VIP et Master.
