@@ -50,7 +50,7 @@ Les items s'écrivent avec leur **identifiant anglais en majuscules** (`COBBLEST
 
 ### Coffres Bêta
 
-| Joueur | VIP | Master |
+| Citoyen | VIP | Master |
 |---|---|---|
 | 40 coffres par niveau | 500 coffres d'emblée | 2000 coffres (maximum) |
 
