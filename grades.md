@@ -2,7 +2,7 @@
 icon: gem
 title: Les Grades
 description: "Tous les grades de DecaCraft : Citoyen, VIP et Master. Comparatif des avantages et liste complète des commandes disponibles pour chaque grade."
-order: 55
+order: 355
 ---
 
 # Les Grades
