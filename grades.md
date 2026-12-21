@@ -1,7 +1,7 @@
 ---
 icon: ruby
 title: Les Grades
-description: "Tous les grades de DecaCraft : Citoyen, VIP et Master. Comparatif des avantages et liste complète des commandes disponibles pour chaque grade."
+description: "Tous les grades de Decacraft : Citoyen, VIP et Master. Vous retrouverez ici un comparatif des avantages et la liste complète des commandes disponibles pour chaque grade."
 order: 355
 ---
 
