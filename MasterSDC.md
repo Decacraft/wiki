@@ -29,7 +29,7 @@ Chaque joueur a **une seule salle des coffres**. Elle peut contenir plusieurs co
 4. Dépose de la cobblestone dans l'Alpha : elle part toute seule dans le Bêta.
 
 
-`<pseudo>` : `[À COMPLÉTER : ton pseudo ou celui du propriétaire de la salle]`.
+`<pseudo>` : `[ton pseudo ou celui du propriétaire de la salle]`.
 Les items s'écrivent avec leur **identifiant anglais en majuscules** (`COBBLESTONE`, `IRON_INGOT`, `OAK_LOG`…).
 
 
