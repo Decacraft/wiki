@@ -149,7 +149,7 @@ Non, une seule salle des coffres est disponible par joueur. En revanche, elle pe
 Un coffre Alpha trie les items jusqu'à **250 blocs** autour de lui.
 
 - Y a-t-il une limite de coffres Bêta ? 
-Oui. Tu débloques 20 coffres Bêta par niveau de joueur. Le grade VIP en donne 250 d'emblée, le grade Master 1000, qui est le maximum.
+Oui. Tu débloques 40 coffres Bêta par niveau de joueur. Le grade VIP en donne 500 d'emblée, le grade Master 2000, qui est le maximum.
 
 - Puis-je supprimer mon coffre Alpha ? 
 Non, pas tant qu'il reste des coffres Bêta dans la même salle des coffres : supprime d'abord tous les Bêta.
