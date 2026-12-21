@@ -54,7 +54,7 @@ Pour commercer avec les autres joueurs, un **market** est disponible. Tu peux y 
 
 | Grade | Places au market |
 |---|:---:|
-| Joueur | 10 |
+| Citoyen | 10 |
 | VIP | 15 |
 | Master | 20 |
 
