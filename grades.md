@@ -116,6 +116,9 @@ Le grade **VIP** (`/vip`) ajoute ces commandes à celles du Citoyen.
 | `/back` | Revenir à ta position précédente |
 | `/wb` ou `/craft` | Ouvrir une table de craft virtuelle |
 | `/tp <pseudo>` | Te téléporter **directement** à un joueur, sans demande |
+| `/plot auto` | Revendiquer une **2<sup>e</sup> parcelle** en monde créatif (refais la commande) |
+| `/plot home 2` | Te téléporter à ta 2<sup>e</sup> parcelle |
+| `/plot flag set weather <clear/rain>` | Retirer (`clear`) ou mettre (`rain`) la pluie sur ta parcelle |
 
 Autres avantages VIP : 30 homes, 15 places au market, 500 coffres Bêta d'emblée, une 2<sup>e</sup> parcelle créative, le choix de la météo et de l'heure de ta parcelle (voir [Monde Créatif](/creative/)), un kick pour inactivité repoussé à 2 h et un délai de `/rtp` de 45 secondes.
 
@@ -130,8 +133,13 @@ Le grade **Master** (`/master`) ajoute ces commandes à celles du VIP.
 | `/master` | Informations sur le grade Master  |
 | `/tpahere` | Envoyer une demande pour qu'un joueur se téléporte à toi |
 | `/feed` | Restaurer ta barre de nourriture, toutes les **3 minutes** |
+| `/plot auto` | Revendiquer une **3<sup>e</sup> parcelle** en monde créatif (refais la commande) |
+| `/plot home 3` | Te téléporter à ta 3<sup>e</sup> parcelle |
+| `/plot setbiome` | Choisir le biome de ta parcelle |
+| `/plot flag set time <0-24000>` | Choisir l'heure du jour ou de la nuit sur ta parcelle (voir [Monde Créatif](/creative/)) |
 
 Autres avantages Master : 50 homes, 20 places au market, 2000 coffres Bêta, une 3<sup>e</sup> parcelle créative, le choix du biome de ta parcelle (voir [Monde Créatif](/creative/)), un kick pour inactivité repoussé à 3 h et un délai de `/rtp` de 30 secondes.
+Vous débloquez également l'accès à la boussole qui permet de se téléporter à l'endroit ciblé.
 
 ## Pages liées
 

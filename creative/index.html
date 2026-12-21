@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851199652979">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851200931138">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../favicon.png" />
-    <link href="../resources/css/retype.css?v=4.6.0.851199652979" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851200931138" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851199652979" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851200931138" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851199652979" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851200931138" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -217,7 +217,7 @@
 |---|:---:|:---:|:---:|
 | Nombre de parcelles | 1 | 2 | 3 |
 | Météo de la parcelle | ❌ | ✅ | ✅ |
-| Heure de la parcelle | ❌ | ✅ | ✅ |
+| Heure de la parcelle | ❌ | ❌ | ✅ |
 | Biome de la parcelle | ❌ | ❌ | ✅ |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
@@ -245,7 +245,7 @@
 <tr>
 <td>Heure de la parcelle</td>
 <td style="text-align: center;"><span class="docs-emoji">&#x274C;</span></td>
-<td style="text-align: center;"><span class="docs-emoji">&#x2705;</span></td>
+<td style="text-align: center;"><span class="docs-emoji">&#x274C;</span></td>
 <td style="text-align: center;"><span class="docs-emoji">&#x2705;</span></td>
 </tr>
 <tr>
@@ -263,8 +263,7 @@
 <retype-table copy-text="| Commande | Effet |
 |---|---|
 | `/plot home 2` | Te téléporte à ta deuxième parcelle |
-| `/plot flag set weather [clear/rain]` | Retire (`clear`) ou met (`rain`) la pluie sur ta parcelle |
-| `/plot flag set time [0-24000]` | Choisit le jour ou la nuit sur ta parcelle (voir le tableau ci-dessous) |">
+| `/plot flag set weather [clear/rain]` | Retire (`clear`) ou met (`rain`) la pluie sur ta parcelle |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -281,6 +280,29 @@
 <tr>
 <td><code translate="no" v-pre>/plot flag set weather [clear/rain]</code></td>
 <td>Retire (<code translate="no" v-pre>clear</code>) ou met (<code translate="no" v-pre>rain</code>) la pluie sur ta parcelle</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<h3 id="avec-le-grade-master">Avec le grade Master</h3>
+<p>En plus des avantages du grade VIP, tu peux avoir une <strong>troisième parcelle</strong>, et choisir le biome de ta parcelle.</p>
+<retype-table copy-text="| Commande | Effet |
+|---|---|
+| `/plot setbiome` | Choisit le biome de ta parcelle |
+| `/plot flag set time [0-24000]` | Choisit le jour ou la nuit sur ta parcelle (voir le tableau ci-dessous) |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Commande</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code translate="no" v-pre>/plot setbiome</code></td>
+<td>Choisit le biome de ta parcelle</td>
 </tr>
 <tr>
 <td><code translate="no" v-pre>/plot flag set time [0-24000]</code></td>
@@ -327,28 +349,6 @@
 </div>
 </retype-table>
 <p>Pour aller plus loin, consulte la <a href="https://minecraft.fandom.com/fr/wiki/Tick">correspondance des ticks sur le wiki Minecraft</a>.</p>
-<h3 id="avec-le-grade-master">Avec le grade Master</h3>
-<p>En plus des avantages du grade VIP, tu peux avoir une <strong>troisième parcelle</strong>, et choisir le biome de ta parcelle.</p>
-<retype-table copy-text="| Commande | Effet |
-|---|---|
-| `/plot setbiome` | Choisit le biome de ta parcelle |">
-<div class="table-wrapper scrollbar overflow-hidden">
-<table class="comfortable">
-<thead>
-<tr>
-<th>Commande</th>
-<th>Effet</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code translate="no" v-pre>/plot setbiome</code></td>
-<td>Choisit le biome de ta parcelle</td>
-</tr>
-</tbody>
-</table>
-</div>
-</retype-table>
 <h2 id="pages-liées">Pages liées</h2>
 <ul>
 <li><a href="../rules/">Règlement</a> : ce qui est permis dans les constructions</li>

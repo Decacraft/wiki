@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851199652979">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851200931138">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../favicon.png" />
-    <link href="../resources/css/retype.css?v=4.6.0.851199652979" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851200931138" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851199652979" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851200931138" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851199652979" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851200931138" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -585,7 +585,10 @@
 | `/vip` | Informations sur le grade VIP |
 | `/back` | Revenir à ta position précédente |
 | `/wb` ou `/craft` | Ouvrir une table de craft virtuelle |
-| `/tp &lt;pseudo&gt;` | Te téléporter **directement** à un joueur, sans demande |">
+| `/tp &lt;pseudo&gt;` | Te téléporter **directement** à un joueur, sans demande |
+| `/plot auto` | Revendiquer une **2&lt;sup&gt;e&lt;/sup&gt; parcelle** en monde créatif (refais la commande) |
+| `/plot home 2` | Te téléporter à ta 2&lt;sup&gt;e&lt;/sup&gt; parcelle |
+| `/plot flag set weather &lt;clear/rain&gt;` | Retirer (`clear`) ou mettre (`rain`) la pluie sur ta parcelle |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -611,6 +614,18 @@
 <td><code translate="no" v-pre>/tp &lt;pseudo&gt;</code></td>
 <td>Te téléporter <strong>directement</strong> à un joueur, sans demande</td>
 </tr>
+<tr>
+<td><code translate="no" v-pre>/plot auto</code></td>
+<td>Revendiquer une <strong>2<sup>e</sup> parcelle</strong> en monde créatif (refais la commande)</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/plot home 2</code></td>
+<td>Te téléporter à ta 2<sup>e</sup> parcelle</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/plot flag set weather &lt;clear/rain&gt;</code></td>
+<td>Retirer (<code translate="no" v-pre>clear</code>) ou mettre (<code translate="no" v-pre>rain</code>) la pluie sur ta parcelle</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -625,7 +640,11 @@
 |---|---|
 | `/master` | Informations sur le grade Master  |
 | `/tpahere` | Envoyer une demande pour qu'un joueur se téléporte à toi |
-| `/feed` | Restaurer ta barre de nourriture, toutes les **3 minutes** |">
+| `/feed` | Restaurer ta barre de nourriture, toutes les **3 minutes** |
+| `/plot auto` | Revendiquer une **3&lt;sup&gt;e&lt;/sup&gt; parcelle** en monde créatif (refais la commande) |
+| `/plot home 3` | Te téléporter à ta 3&lt;sup&gt;e&lt;/sup&gt; parcelle |
+| `/plot setbiome` | Choisir le biome de ta parcelle |
+| `/plot flag set time &lt;0-24000&gt;` | Choisir l'heure du jour ou de la nuit sur ta parcelle (voir [Monde Créatif](/creative/)) |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -647,11 +666,28 @@
 <td><code translate="no" v-pre>/feed</code></td>
 <td>Restaurer ta barre de nourriture, toutes les <strong>3 minutes</strong></td>
 </tr>
+<tr>
+<td><code translate="no" v-pre>/plot auto</code></td>
+<td>Revendiquer une <strong>3<sup>e</sup> parcelle</strong> en monde créatif (refais la commande)</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/plot home 3</code></td>
+<td>Te téléporter à ta 3<sup>e</sup> parcelle</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/plot setbiome</code></td>
+<td>Choisir le biome de ta parcelle</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>/plot flag set time &lt;0-24000&gt;</code></td>
+<td>Choisir l&#x27;heure du jour ou de la nuit sur ta parcelle (voir <a href="../creative/">Monde Créatif</a>)</td>
+</tr>
 </tbody>
 </table>
 </div>
 </retype-table>
-<p>Autres avantages Master : 50 homes, 20 places au market, 2000 coffres Bêta, une 3<sup>e</sup> parcelle créative, le choix du biome de ta parcelle (voir <a href="../creative/">Monde Créatif</a>), un kick pour inactivité repoussé à 3 h et un délai de <code translate="no" v-pre>/rtp</code> de 30 secondes.</p>
+<p>Autres avantages Master : 50 homes, 20 places au market, 2000 coffres Bêta, une 3<sup>e</sup> parcelle créative, le choix du biome de ta parcelle (voir <a href="../creative/">Monde Créatif</a>), un kick pour inactivité repoussé à 3 h et un délai de <code translate="no" v-pre>/rtp</code> de 30 secondes.
+Vous débloquez également l&#x27;accès à la boussole qui permet de se téléporter à l&#x27;endroit ciblé.</p>
 <h2 id="pages-liées">Pages liées</h2>
 <ul>
 <li><a href="/play-to-win/">Play to Win</a> : la progression, indépendante des grades</li>

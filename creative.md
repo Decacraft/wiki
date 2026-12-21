@@ -31,7 +31,7 @@ Les grades apportent plus de confort dans le monde créatif.
 |---|:---:|:---:|:---:|
 | Nombre de parcelles | 1 | 2 | 3 |
 | Météo de la parcelle | ❌ | ✅ | ✅ |
-| Heure de la parcelle | ❌ | ✅ | ✅ |
+| Heure de la parcelle | ❌ | ❌ | ✅ |
 | Biome de la parcelle | ❌ | ❌ | ✅ |
 
 ### Avec le grade VIP
@@ -42,6 +42,14 @@ Tu peux avoir une **deuxième parcelle** : refais la commande `/plot auto` pour 
 |---|---|
 | `/plot home 2` | Te téléporte à ta deuxième parcelle |
 | `/plot flag set weather [clear/rain]` | Retire (`clear`) ou met (`rain`) la pluie sur ta parcelle |
+
+### Avec le grade Master
+
+En plus des avantages du grade VIP, tu peux avoir une **troisième parcelle**, et choisir le biome de ta parcelle.
+
+| Commande | Effet |
+|---|---|
+| `/plot setbiome` | Choisit le biome de ta parcelle |
 | `/plot flag set time [0-24000]` | Choisit le jour ou la nuit sur ta parcelle (voir le tableau ci-dessous) |
 
 Valeurs courantes pour `/plot flag set time` (cycle jour/nuit de Minecraft, en ticks) :
@@ -54,15 +62,6 @@ Valeurs courantes pour `/plot flag set time` (cycle jour/nuit de Minecraft, en t
 | 18000 | Minuit |
 
 Pour aller plus loin, consulte la [correspondance des ticks sur le wiki Minecraft](https://minecraft.fandom.com/fr/wiki/Tick).
-
-### Avec le grade Master
-
-En plus des avantages du grade VIP, tu peux avoir une **troisième parcelle**, et choisir le biome de ta parcelle.
-
-| Commande | Effet |
-|---|---|
-| `/plot setbiome` | Choisit le biome de ta parcelle |
-
 ## Pages liées
 
 - [Règlement](/rules/) : ce qui est permis dans les constructions
