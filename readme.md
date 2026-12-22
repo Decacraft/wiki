@@ -50,3 +50,20 @@ Ce wiki regroupe tout ce qu'il faut savoir pour bien débuter et profiter du ser
 - Une question sur le wiki ou une erreur à signaler ? Dis-le-nous sur le Discord.
 
 **Bon jeu sur DecaCraft !**
+
+---
+## 🗳️ Soutenir Decacraft
+
+Voter est **gratuit** te rapporte des récompenses et soutient le serveur : **1 point de vote** et **1 clef de vote** pour les [Mystery Box](/mysterybox/), même si tu es hors ligne. Tu peux voter à nouveau toutes les 1 h 30 ou 2 h selon le site.
+ 
+| Site de vote | Lien |
+|---|---|
+| Site 1 | https://serveur-prive.net/minecraft/decacraft/vote |
+| Site 2 | https://serveur-minecraft.com/4761 |
+| Site 3 | https://top-serveurs.net/minecraft/vote/decacraft-survie-freebuild |
+ 
+> **⚠️ N'oublie pas** de renseigner ton **pseudo Minecraft** sur le site de vote, sinon tu ne reçois pas ta récompense. Tu peux aussi retrouver tous les liens en jeu avec `/vote`. 
+ 
+Tu peux aussi soutenir le serveur avec la [boutique](https://decacraft.tebex.io) (ou `/boutique` en jeu) : les grades **VIP** (5 €) et **Master** (15 €) t'apportent du confort supplémentaire, sans aucune puissance en plus. Voir la page [Les Grades](/grades/).
+ 
+Merci pour ton soutien ! 🙏
