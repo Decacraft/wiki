@@ -1,7 +1,8 @@
 ---
 icon: light-bulb
 title: Particularités du serveur
-description: "Ce qui rend DecaCraft unique :les du portails du spawn, les cosmétiques, les têtes de décoration, un jump infini, et plein d'autres fonctionnalités !"
+description: "Ce qui rend DecaCraft unique : les du portails du spawn, les cosmétiques, les têtes de décoration, un jump infini, et plein d'autres fonctionnalités !"
+order: 286
 ---
 
 # Particularités du serveur
@@ -66,11 +67,15 @@ Au spawn, à la **sortie de l'église**, une **plaque de pression** indique **«
 
 À côté de la plaque de pression, un **classement des 10 meilleurs jumpeurs** est affiché. Réussis le parcours le plus vite possible pour y apparaître !
 
-## Dormir dans un lit
+## Dormir dans un lit et passer la pluie
 
 Pas besoin que tout le monde dorme : il suffit de **50 % + 1 des joueurs actifs du monde** dans un lit pour passer la nuit.
 
 > **⚠️ Attention :** cela **ne fonctionne pas** dans les mondes ressources.
+
+Basé sur le même systeme, le serveur peux voter pour passer la pluie ! il suffit aussi de **50 % + 1 des joueurs actifs du monde**.
+
+> **⚠️ Attention :** cela **fonctionne** que dans le monde principal.
 
 ## Explosions
 
