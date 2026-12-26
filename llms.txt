@@ -16,3 +16,4 @@
 - [Porte-armures personnalisés](https://wiki.decacraft.net/easyarmorstand.md): Personnalise tes porte-armures avec le plugin EasyArmorStand (EAS) : bâton éditeur, déplacement, options, couleurs de nom et copie des paramètres, sans commandes.
 - [Recettes personnalisées](https://wiki.decacraft.net/customrecipe.md): La liste des recettes de craft exclusives à DecaCraft : cadre invisible, ardoise des abîmes renforcée, grelampes, carte indestructible, coffre Alpha et éditeur de porte-armures.
 - [Monde Créatif](https://wiki.decacraft.net/creative.md): Le monde créatif de DecaCraft : obtiens ta parcelle de 100x100 et construis en mode créatif. Commandes /plot, partage avec des amis et avantages VIP et Master.
+- [Particularités du serveur](https://wiki.decacraft.net/particularity.md): Ce qui rend DecaCraft unique :les du portails du spawn, les cosmétiques, les têtes de décoration, un jump infini, et plein d'autres fonctionnalités !
