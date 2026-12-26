@@ -21,7 +21,7 @@ Ce wiki regroupe tout ce qu'il faut savoir pour bien débuter et profiter du ser
 3. **Découvre les [mondes](/world/)** : un monde pour construire, un monde pour récolter. Ne mélange pas les deux !
 4. **Protège tes coffres** : ils sont verrouillés automatiquement.
 5. **Gagne tes premiers Ð** en vendant tes minerais avec `/sell hand` ou `/sell inventory` (voir l'[économie](/economy/)).
-6. **Monte de niveau** : chaque action te rapporte de l'XP, voir le [système Play2Win](Play%20to%20Win.md).
+6. **Monte de niveau** : chaque action te rapporte de l'XP, voir le [système Play2Win](<Play to Win.md>).
 
 ---
 
@@ -30,7 +30,7 @@ Ce wiki regroupe tout ce qu'il faut savoir pour bien débuter et profiter du ser
 | Page | Ce que tu y trouveras |
 |---|---|
 | [📜 Règlement](/rules/) | Les règles du serveur et les sanctions |
-| [🏆 Play to Win](Play%20to%20Win.md) | La progression, l'XP et les récompenses |
+| [🏆 Play to Win](<Play to Win.md>) | La progression, l'XP et les récompenses |
 | [🌍 Les Mondes](/world/) | À quoi sert chaque monde |
 | [💰 L'économie](/economy/) | Le Ð, le codex des prix et le market |
 | [🔒 Les Protections](/bolt/) | Verrouiller coffres, fours, portes… |

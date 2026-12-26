@@ -51,7 +51,7 @@ La **Vote Party** est un objectif collectif : tous les joueurs votent, et toute 
 Quand la Vote Party se déclenche, **tous les joueurs connectés** reçoivent :
 
 - **5 000 Ð** (voir [L'économie](/economy/))
-- un **bonus d'XP ×2** sur le système [Play to Win](Play%20to%20Win.md) pendant **30 minutes**.
+- un **bonus d'XP ×2** sur le système [Play to Win](<Play to Win.md>) pendant **30 minutes**.
 - 
 > **ℹ️ Il faut être connecté** au moment du déclenchement pour profiter du bonus d'argent.
 
@@ -62,5 +62,5 @@ Un **classement des meilleurs voteurs** est affiché dans le bâtiment **Temple 
 ## Pages liées
 
 - [Mystery Box](/mysterybox/) : utilise tes clefs de vote
-- [Play to Win](Play%20to%20Win.md) : le système d'XP et de niveaux
+- [Play to Win](<Play to Win.md>) : le système d'XP et de niveaux
 - [L'économie](/economy/) : à quoi servent les Ð
