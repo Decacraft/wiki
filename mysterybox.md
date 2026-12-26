@@ -40,5 +40,5 @@ Il y a trois façons de se procurer de quoi ouvrir des box :
 ## Pages liées
 
 - [Vote et Vote Party](/vote/) : gagne des clefs de vote
-- [Play to Win](/play-to-win/) : les succès et les récompenses
+- [Play to Win](Play%20to%20Win.md) : les succès et les récompenses
 - [L'économie](/economy/) : gagne des Ð
