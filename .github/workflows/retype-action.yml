@@ -15,6 +15,15 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: retypeapp/action-build@latest
+        id: build
+        continue-on-error: true
+
+      - name: Vider la sortie partielle
+        if: steps.build.outcome == 'failure'
+        run: rm -rf "${WORKFLOW_RETYPE_DIR:?}"/*
+
+      - uses: retypeapp/action-build@latest
+        if: steps.build.outcome == 'failure'
 
       - uses: retypeapp/action-github-pages@latest
         with:
