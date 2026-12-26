@@ -1,5 +1,3 @@
-poweredByRetype: false
-
 branding:
   label: Wiki
   logo: /logo.png
@@ -12,10 +10,6 @@ url: https://wiki.decacraft.net
 
 favicon: /favicon.png
 
-hub:
-  link: https://wiki.decacraft.net
-  alt: Accueil
-  
 links:
   - text: Site internet
     link: https://decacraft.net

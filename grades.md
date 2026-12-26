@@ -7,7 +7,7 @@ order: 355
 
 # Les Grades
 
-DecaCraft compte **trois grades** : **Citoyen**, **VIP** et **Master**. Chaque grade apporte plus de **confort** (téléportations, commandes pratiques, places supplémentaires), jamais de la puissance : ils ne remplacent pas la progression [Play to Win](/play-to-win/).
+DecaCraft compte **trois grades** : **Citoyen**, **VIP** et **Master**. Chaque grade apporte plus de **confort** (téléportations, commandes pratiques, places supplémentaires), jamais de la puissance : ils ne remplacent pas la progression [Play to Win](Play%20to%20Win.md).
 
 > **ℹ️ Les grades sont cumulatifs :** un VIP a aussi toutes les commandes du Citoyen, et un Master a aussi celles du VIP.
 
@@ -150,7 +150,7 @@ Vous débloquez également l'accès à la boussole qui permet de se téléporter
 
 ## Pages liées
 
-- [Play to Win](/play-to-win/) : la progression, indépendante des grades
+- [Play to Win](Play%20to%20Win.md) : la progression, indépendante des grades
 - [L'économie](/economy/) : le market et la monnaie
 - [Monde Créatif](/creative/) : les parcelles et leurs options
 - [Master SDC](/mastersdc/) : les coffres Bêta par grade
