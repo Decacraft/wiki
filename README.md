@@ -15,7 +15,7 @@ Ce wiki regroupe tout ce qu'il faut savoir pour bien débuter et profiter du ser
 |||
 |---|---|
 | **IP du serveur** | `decacraft.net` |
-| **Version Minecraft** | `Java edition : 26.3` |
+| **Version Minecraft** | `Java edition : 26.4.1` |
 | **Discord** | discord.decacraft.net |
 | **Site internet** | [decacraft.net](https://decacraft.net) |
 
