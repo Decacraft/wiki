@@ -17,9 +17,10 @@ DecaCraft change quelques règles du Minecraft classique pour rendre le jeu plus
 | [Cosmétiques](#cosmétiques) | Boutique du spawn, events et boîte mystère de vote |
 | [Têtes de décoration](#têtes-de-décoration-hdb) | Plus de 90 000 têtes à 1000 Ð |
 | [Le Jump](#le-jump) | Plaque de pression à la sortie de l'église, avec un top 10 |
-| [Dormir](#dormir-dans-un-lit) | 50 % + 1 des joueurs actifs du monde |
+| [Dormir](#dormir-dans-un-lit-et-passer-la-pluie) | 50 % + 1 des joueurs actifs du monde |
 | [Explosions](#explosions) | Sans dégâts aux blocs, sauf dans les mondes ressources |
 | [Cadre sur coffre](#cadre-sur-coffre) | Un clic sur le cadre ouvre le coffre |
+| [Objet dans le tchat](#monter-un-objet-dans-le-tchat) | Permet de montrer les caractéristiques d'un objet dans le tchat |
 | [Feuilles](#feuilles-rapides) | Elles disparaissent vite |
 | [Têtes de mobs](#têtes-de-mobs) | Tous les mobs peuvent lâcher leur tête |
 | [Mariage](#mariage) | Demande à un membre du staff, 20 000 Ð pour le couple |
@@ -96,6 +97,11 @@ Pose un **cadre** sur un coffre pour l'ouvrir d'un simple clic **sur le cadre**.
 - Cela fonctionne avec le **cadre classique**, le **cadre luisant** et le **cadre invisible** (voir [Recettes personnalisées](/customrecipe/)).
 - Idéal pour ouvrir un coffre facilement.
 - Pour tourner l'objet du cadre, accroupis-toi.
+
+## Monter un objet dans le tchat
+
+Ecrit `[i]` dans le tchat pour monter aux autres joueurs l'objet que tu as dans la main. Tu peux l'intégrer dans un phrase ou le mettre seul.
+Passe ta souris sur l'objet dans le tchat, tu y verras toutes ses caractéristiques. 
 
 ## Feuilles rapides
 
