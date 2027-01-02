@@ -16,13 +16,14 @@ DecaCraft change quelques règles du Minecraft classique pour rendre le jeu plus
 | [Portails Nether et End](#portails-nether-et-end) | Désactivés : passe par les portails du spawn |
 | [Cosmétiques](#cosmétiques) | Boutique du spawn, events et boîte mystère de vote |
 | [Têtes de décoration](#têtes-de-décoration-hdb) | Plus de 90 000 têtes à 1000 Ð |
-| [Le Jump](#le-jump) | Plaque de pression à la sortie de l'église, avec un top 10 |
+| [Oxydation du cuivre](#oxydation-du-cuivre) | Un chaudron d'eau fait vieillir le cuivre |
 | [Dormir](#dormir-dans-un-lit-et-passer-la-pluie) | 50 % + 1 des joueurs actifs du monde |
 | [Explosions](#explosions) | Sans dégâts aux blocs, sauf dans les mondes ressources |
 | [Cadre sur coffre](#cadre-sur-coffre) | Un clic sur le cadre ouvre le coffre |
 | [Objet dans le tchat](#monter-un-objet-dans-le-tchat) | Permet de montrer les caractéristiques d'un objet dans le tchat |
 | [Feuilles](#feuilles-rapides) | Elles disparaissent vite |
 | [Têtes de mobs](#têtes-de-mobs) | Tous les mobs peuvent lâcher leur tête |
+| [Le Jump](#le-jump) | Plaque de pression à la sortie de l'église, avec un top 10 |
 | [Mariage](#mariage) | Demande à un membre du staff, 20 000 Ð pour le couple |
 
 ## Portails Nether et End
@@ -62,21 +63,22 @@ Plus de **90 000 têtes de décoration** sont disponibles pour décorer tes cons
 - **Prix :** **1 000 Ð** la tête (voir [L'économie](/economy/)).
 - **PNJ :** un PNJ vend aussi ces têtes, dans la **boutique de cosmétiques** du spawn.
 
-## Le Jump
+## Oxydation du cuivre
 
-Au spawn, à la **sortie de l'église**, une **plaque de pression** indique **« Démarrer le Jump »**. Marche dessus pour commencer le parcours.
+Tu peux faire **vieillir ton cuivre** toi-même, sans attendre. Jette tes objets en cuivre dans un **chaudron rempli d'eau** : ils s'oxydent **petit à petit**.
 
-À côté de la plaque de pression, un **classement des 10 meilleurs jumpeurs** est affiché. Réussis le parcours le plus vite possible pour y apparaître !
+| Étape | Aspect |
+|---|---|
+| 1 | Cuivre |
+| 2 | Cuivre exposé |
+| 3 | Cuivre érodé |
+| 4 | Cuivre oxydé |
 
-## Dormir dans un lit et passer la pluie
+Il s'écoule **5 secondes** entre chaque étape, et l'**eau du chaudron n'est pas consommée**.
 
-Pas besoin que tout le monde dorme : il suffit de **50 % + 1 des joueurs actifs du monde** dans un lit pour passer la nuit.
+**Objets concernés :** blocs, portes, barreaux, trappes, lanternes et chaînes en cuivre.
 
-> **⚠️ Attention :** cela **ne fonctionne pas** dans les mondes ressources.
-
-Basé sur le même systeme, le serveur peux voter pour passer la pluie ! il suffit aussi de **50 % + 1 des joueurs actifs du monde**.
-
-> **⚠️ Attention :** cela **fonctionne** que dans le monde principal.
+> **⚠️ Attention :** l'objet ne doit **pas être ciré**. Un objet ciré ne s'oxyde pas.
 
 ## Explosions
 
@@ -113,6 +115,22 @@ Les mobs peuvent lâcher leur **tête** quand tu les tues.
 
 - Le **taux de drop diffère selon les mobs**.
 - Tu peux consulter les taux dans les **progrès de Minecraft** (touche **`L`** par défaut).
+
+## Le Jump
+
+Au spawn, à la **sortie de l'église**, une **plaque de pression** indique **« Démarrer le Jump »**. Marche dessus pour commencer le parcours.
+
+À côté de la plaque de pression, un **classement des 10 meilleurs jumpeurs** est affiché. Réussis le parcours le plus loin possible pour y apparaître !
+
+## Dormir dans un lit et passer la pluie
+
+Pas besoin que tout le monde dorme : il suffit de **50 % + 1 des joueurs actifs du monde** dans un lit pour passer la nuit.
+
+> **⚠️ Attention :** cela **ne fonctionne pas** dans les mondes ressources.
+
+Basé sur le même systeme, le serveur peux voter pour passer la pluie ! il suffit aussi de **50 % + 1 des joueurs actifs du monde**.
+
+> **⚠️ Attention :** cela **fonctionne** que dans le monde principal.
 
 ## Mariage
 
